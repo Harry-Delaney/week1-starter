@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.tud.weathermap" version="1.0.0" xmlns="http://www.w3.org/ns/widgets">
+    <name>WeatherMap</name>
+    <description>
+        Real-time weather mapping application with interactive features
+    </description>
+    <author email="dev@tud.ie" href="https://tud.ie">
+        TUD Development Team
+    </author>
+
+    <content src="index.html" />
+
+    <!-- Universal Access -->
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+
+    <!-- Permissions -->
+    <preference name="permissions" value="none" />
+    <preference name="Orientation" value="default" />
+    <preference name="target-device" value="universal" />
+    <preference name="fullscreen" value="false" />
+    <preference name="StatusBarOverlaysWebView" value="false" />
+    <preference name="StatusBarBackgroundColor" value="#667eea" />
+
+    <!-- Android Configuration -->
+    <platform name="android">
+        <preference name="android-minSdkVersion" value="24" />
+        <preference name="android-targetSdkVersion" value="33" />
+        <icon density="ldpi" src="www/res/icon/android/ldpi.png" />
+        <icon density="mdpi" src="www/res/icon/android/mdpi.png" />
+        <icon density="hdpi" src="www/res/icon/android/hdpi.png" />
+        <icon density="xhdpi" src="www/res/icon/android/xhdpi.png" />
+        <allow-intent href="market:*" />
+    </platform>
+
+    <!-- iOS Configuration -->
+    <platform name="ios">
+        <preference name="target-device" value="universal" />
+        <icon height="57" src="www/res/icon/ios/icon-57.png" width="57" />
+        <icon height="114" src="www/res/icon/ios/icon-57-2x.png" width="114" />
+        <icon height="180" src="www/res/icon/ios/icon-60-3x.png" width="180" />
+        <allow-intent href="itms:*" />
+        <allow-intent href="itms-apps:*" />
+    </platform>
+</widget>

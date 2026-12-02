@@ -1,0 +1,20 @@
+services:
+  cordova:
+    build:
+      context: .
+      dockerfile: Dockerfile.cordova
+    working_dir: /workspace
+    volumes:
+      - ./weathermap-mobile:/workspace
+      - npm_cache:/root/.npm
+
+  preview:
+    image: nginx:1.27-alpine
+    ports:
+      - "127.0.0.1:8002:80"
+    volumes:
+      - ./weathermap-mobile/platforms/browser/www:/usr/share/nginx/html:ro
+      - ./preview.conf:/etc/nginx/conf.d/default.conf:ro
+
+volumes:
+  npm_cache:
